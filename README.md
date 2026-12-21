@@ -218,6 +218,7 @@ General AI video pipelines you can bend into a drama workflow.
 - [oh-my-minimaxh3-director](https://github.com/TFboy1/oh-my-minimaxh3-director) ★194 - Script to storyboard to MiniMax H3 clips to a Jianying draft. ([write-up](https://openmicrodrama.com/projects/tfboy1-oh-my-minimaxh3-director))
 - [MuseDock](https://github.com/renmengwen/MuseDock) ★172 - Local workbench for AI explainer videos and whiteboard animations. ([write-up](https://openmicrodrama.com/projects/renmengwen-musedock))
 - [Vibefilming](https://github.com/wangzai-double-milk/Vibefilming) ★142 - A finished short film from one plain sentence, with AI review and reshoots. ([write-up](https://openmicrodrama.com/projects/wangzai-double-milk-vibefilming))
+- [Maestro MCP (Ace Data Cloud)](https://github.com/AceDataCloud/MaestroMCP) - Connects an agent to a metered video service that turns a short drama brief into a captioned render and retrieves it by task ID.
 
 ## Model tooling
 
