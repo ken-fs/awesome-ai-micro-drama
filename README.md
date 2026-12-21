@@ -166,6 +166,7 @@ Ready-made node workflows for video, lip sync and consistent characters.
 - [ComfyUI-MiniMax-H3-Promptor](https://github.com/1038lab/ComfyUI-MiniMax-H3-Promptor) ★282 - Writes MiniMax H3 video prompts from your images, video and audio. ([write-up](https://openmicrodrama.com/projects/1038lab-comfyui-minimax-h3-promptor))
 - [ComfyUI-OrbitSheets](https://github.com/lumosai8/ComfyUI-OrbitSheets) ★87 - ComfyUI nodes for character and location reference sheets from one camera move. ([write-up](https://openmicrodrama.com/projects/lumosai8-comfyui-orbitsheets))
 - [auto-video-agent](https://github.com/letmehappycode/auto-video-agent) ★13 - Subtitle file in, illustrated slideshow video out, run by Claude Code. ⚠️ no license ([write-up](https://openmicrodrama.com/projects/letmehappycode-auto-video-agent))
+- [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 ## Editing, voice and audio
 
